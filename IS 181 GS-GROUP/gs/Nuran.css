@@ -1,0 +1,9 @@
+ body{font-family: 'Times New Roman', Times, serif; color: purple; background-color: white; line-height: 0.5cm; margin: 0cm;}
+h1{text-align: center; color: black; font-weight: bold; line-height: 1cm;}
+ul{list-style-type: disc;border-radius: 0cm;}
+table{border: 1px solid black; width: 100%; border-collapse: collapse; margin: 1%; height: 5%;}
+caption{color: black;}
+thead{padding: 0.2cm; text-align: center;}
+td{padding: 0.2cm; border: 1px solid black; text-align: left;}
+img{border: 1cm; padding: 0.01%; margin: 0.5cm; transition: 1ms;}
+img:hover{opacity: 1; transform: scale(1.5);}
