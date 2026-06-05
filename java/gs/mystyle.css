@@ -1,0 +1,52 @@
+
+                body{
+                    margin: 10px;
+                    background-image:url(black\ wall.jpg);
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                    display:block;
+                    padding:10%;
+                    padding-top: 0%;
+                    padding-bottom:0.5% ;
+                    padding-right: 0.5%;
+                }
+                h3,h4{
+                    color:cyan;
+                    text-align:center;
+                    font:bold;
+                }
+                p{
+                    color:palegreen;
+                    text-size-adjust:40px;
+                    text-align:left;
+                    font:bold;
+                }
+                caption{
+                    text-align: center;
+                    font-size: larger;
+                    color:cyan;
+                }
+                table{
+                text-align: center;
+            border-color:softwhite;
+            }
+            th{
+                color:silver;
+                font-size: x-large;
+            }
+            li{
+                color:palegreen
+            }
+            td{
+                color:palegreen;
+                font: bold;
+            }
+        img:hover{
+        transform:scale(2);
+        transtion :0.8s;
+        }
+        a:hover{
+            color:purple
+        }
+
+    

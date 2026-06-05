@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tumaini Njeje - Profile</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <!-- Dark/Light Mode Toggle Button inside header -->
+    <header>
+        <button id="theme-toggle" style="float: right; margin: 10px; padding: 5px 10px; cursor: pointer;">Dark Mode</button>
+        <h1>My Information</h1>
+        <p>
+            <a href="index.html">Home</a> |
+            <a href="contact.html">Contact</a>
+        </p>
+    </header>
+
+    <section>
+        <h2><strong>Name:</strong> Tumaini Njeje</h2>
+        <h3>Biography</h3>
+        <p>
+            Hello! My name is Tumaini Njeje. I am a student at the University of Dar es Salaam, a young man with remarkable drive, intellectual curiosity, and a passion for both technology and human connection. I have grown into someone whose character is as impressive as my achievements. I am a motivated student currently pursuing my studies in Bsc. Business Information Technology (BIT). I have a strong vision for web development and software engineering.
+        </p>
+
+        <h2>My Skills</h2>
+        <p>I have developed a variety of skills through my academic and personal journey. <em>(Click a skill category to see/hide tools)</em></p>
+        
+        <!-- Added .skill-item and .hidden-details classes for the JS Toggle feature -->
+        <ul class="skills-list">
+            <li class="skill-item">
+                <strong>Web Development</strong>
+                <div class="skill-details hidden">
+                    <ul>
+                        <li>HTML5</li>
+                        <li>HTTP/HTTPS</li>
+                    </ul>
+                </div>
+            </li>
+            <li class="skill-item">
+                <strong>Programming Languages</strong>
+                <div class="skill-details hidden">
+                    <ul>
+                        <li>C Language</li> 
+                    </ul>
+                </div>
+            </li>
+            <li class="skill-item">
+                <strong>Software & Tools</strong>
+                <div class="skill-details hidden">
+                    <ul>
+                        <li>Git and GitHub</li>
+                        <li>Visual Studio Code</li>
+                        <li>MS Excel</li>
+                    </ul> 
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Education Background</h2>
+        <!-- Added a button to trigger the JS Sorting engine -->
+        <button id="sort-btn" style="margin-bottom: 10px; padding: 5px 10px; cursor: pointer;">Sort by Year (Ascending)</button>
+        <table border="1" id="education-table">
+            <thead>
+                <tr>
+                    <th>Education Level</th>
+                    <th>School</th>
+                    <th>Year</th>
+                    <th>Achievement</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Primary</strong></td>
+                    <td>MBOZI</td>    
+                    <td>2011-2018</td> 
+                    <td>PSLC</td>           
+                </tr>
+                <tr>
+                    <td><strong>Secondary</strong></td>
+                    <td>IDIMI</td>    
+                    <td>2019-2022</td> 
+                    <td>CSEE</td>           
+                </tr>
+                <tr>
+                    <td><strong>Advance</strong></td>
+                    <td>RUNGWA</td>    
+                    <!-- Corrected potential typo in chronological order 2023-2025 -->
+                    <td>2023-2025</td> 
+                    <td>ACSEE</td>           
+                </tr>
+                <tr>
+                    <td><strong>University (Current)</strong></td>
+                    <td>UDSM</td>    
+                    <td>2025-2028</td> 
+                    <td>Bsc. Business Information Technology</td>           
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>My Hobbies & Interests</h2>
+        <p>Click "Read More" to see more details about what I like to do!</p>
+        <ul>
+            <li>
+                <strong>Graphics Design & Programming</strong>
+                <div class="hobby-text collapsed" id="hobby-desc">
+                    I love graphics designing and building visual content. Using tools like Canva and Adobe Photoshop, I create digital assets. Alongside design, low-level programming in C and system structures keeps my intellectual curiosity highly engaged. I also actively participate in praise and worship activities. You can use Photoshop and Canva to design high-quality sermon graphics, social media announcements, event flyers, and lyric presentation slides. Good design removes distractions and helps people focus on the message.
+                </div>
+                <button id="hobby-toggle-btn" style="padding: 2px 8px; font-size: 12px; cursor: pointer;">Read More</button>
+            </li>
+        </ul>
+        
+        <div class="hobby-images">
+            <!-- Added lightbox-target class to pictures for the interactive overlay -->
+            <img src="T2.jpg" alt="Graphics Design Portfolio Item" width="250" class="lightbox-target" style="cursor:pointer; margin:10px;">
+            <img src="T3.jpg" alt="Programming & Worship Activity" width="250" class="lightbox-target" style="cursor:pointer; margin:10px;">
+        </div>
+
+        <h3>Favorite Links</h3>
+        <ul>
+            <li><a href="https://m.twitch.tv/">Twitch</a></li>
+            <li><a href="https://www.youtube.com/">YouTube</a></li>
+            <li><a href="https://store.steampowered.com/">Steam</a></li>
+        </ul>
+
+        <h2>Contacts</h2>
+        <p>
+           Email: <a href="mailto:njejetumainiwiliad@gmail.com">njejetumainiwiliad@gmail.com</a><br>
+           Phone: <a href="tel:0740296072">0740296072</a><br>
+           GitHub: <a href="https://github.com/njejetumainiwiliad" target="_blank">njejetumainiwiliad</a>
+        </p>
+    </section>
+
+    <!-- Scroll to Top Button Element -->
+    <button id="scroll-top-btn" title="Go to top">↑ Top</button>
+
+    <footer>
+         <small>&copy; 2026 Tumaini Njeje[cite: 1]</small>
+    </footer>
+
+    <!-- LINK TO YOUR EXTERNAL JS FILE - AS PER RULES -->
+    <script src="js/profile-tumaini.js" defer></script>
+</body>
+</html>

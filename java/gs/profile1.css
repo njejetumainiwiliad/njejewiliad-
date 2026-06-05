@@ -1,0 +1,88 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.5;
+    background-color: #ececd8;
+    color: #3a2929;
+    max-width: 80%;
+    margin: 0% 20% 0% 20%;
+}
+
+h1 {
+    color: #1a73e8;
+    text-align: center;
+    border-bottom:3px solid #1a73e8;
+    padding-bottom: 20px;
+}
+
+h2 {
+    color: #ececd8;
+    background: #78acff;
+    padding: 10px;
+    border-radius: 40px 0px 40px 0px;
+}
+
+h3 {
+    color:#78acff
+}
+
+ul {
+    list-style-type: circle;
+    background: #ececd8;
+}
+
+#li1, #li2, #li3{
+    background: #b6d1fd;
+    border-radius: 10px;
+}
+
+table {
+    height: auto;
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    border: 1px solid;
+    background-color: #1a73e8;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid;
+}
+
+img {
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+img:hover {
+    transform: scale(1.1,1.1);
+}
+/* Dark Mode Styles */
+body.dark-theme {
+    background-color: #1e1e1e;
+    color: #f5f5f5;
+}
+
+body.dark-theme h2 {
+    background: #1a73e8;
+    color: #ffffff;
+}
+
+body.dark-theme table {
+    background: #2d2d2d;
+    color: #ffffff;
+}
+
+body.dark-theme td {
+    border: 1px solid #444;
+}
+
+body.dark-theme ul {
+    background: #1e1e1e;
+}

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tumaini njeje</title>
+    <link rel="stylesheet" href="css.css">
+   
+        
+</head>
+<body>
+    <header>
+        <h1> My Information</h1>
+        <p>
+            <a href="index.html">Home</a> |
+            <a href="contact.html">Contact</a>
+        </p>
+        <!-- Kipengele cha 6: Kitufe cha Dark/Light Mode -->
+        <button onclick="changeDark/Light()">Dark/Light Mode</button>
+    </header>
+
+    <section>
+        <h2><strong>Name:</strong> Tumaini njeje</h2>
+        <h3>Biography</h3>
+        <p>
+            Hello! My name is Tumaini njeje, I am a student of University of Dar es Salaam, A young man with remarkable drive, intellectual curiosity, and a passion for both technology and human connection. I have grown into someone whose character is as impressive as my achievements.
+            I am a motivated student currently pursuing my studies in Bsc. Business Information Technology (BIT).
+            I have a strong vision for web development and software.
+        </p>
+
+        <!-- Kipengele cha 1: Sehemu ya Ujuzi yenye Shw/Hide Toggle -->
+        <h2>My Skills </h2>
+        <ul>
+            <li>
+                <span class="skill-item" onclick="toggleskill(this)">Web Development</span>
+                <div class="hidden-details">
+                    <ul>
+                        <li>HTML5</li>
+                        <li>HTTP/HTTPS</li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <span class="skill-item" onclick="toggleUjuzi(this)">Programming Languages</span>
+                <div class="hidden-details">
+                    <ul>
+                        <li>C Language</li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <span class="skill-item" onclick="toggleUjuzi(this)">Software & Tools</span>
+                <div class="hidden-details">
+                    <ul>
+                        <li>Git and GitHub</li>
+                        <li>Visual Studio Code</li>
+                        <li>Excel</li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <!-- Kipengele cha 2: Kitufe cha kupanga Jedwali la Elimu -->
+        <h2>Education Background</h2>
+        <button onclick="pangaJedwali()">Sort by Year (Toggle)</button><br><br>
+        
+        <table border="1" id="jedwaliElimu">
+            <thead>
+                <tr>
+                    <th>Education level</th>
+                    <th>School</th>
+                    <th>Year</th>
+                    <th>Achievement</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Primary</strong></td>
+                    <td>MBOZI</td>    
+                    <td>2011</td> <!-- Umewekwa mwaka mmoja wa kuanza ili kurahisisha sorting -->
+                    <td>PSLC</td>           
+                </tr>
+                <tr>
+                    <td><strong>Secondary</strong></td>
+                    <td>IDIMI</td>    
+                    <td>2019</td> 
+                    <td>CSEE</td>           
+                </tr>
+                <tr>
+                    <td><strong>Advance</strong></td>
+                    <td>RUNGWA</td>    
+                    <td>2023</td> 
+                    <td>ACSEE</td>           
+                </tr>
+                <tr>
+                    <td><strong>University (Current)</strong></td>
+                    <td>UDSM</td>    
+                    <td>2025</td> 
+                    <td>Bsc. Business Information Technology</td>           
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Kipengele cha 3 na 4: Hobbies zenye Read More na Lightbox kwenye picha -->
+        <h2>My Hobbies/Interests</h2>
+        <ul>
+            <li>
+                <strong>Graphics Design</strong>
+                <p id="hobby1" class="hobby-text">
+                    Napenda sana kufanya graphics designing kwa kutumia programu mbalimbali. Hii inanisaidia kuwa mbunifu katika kutengeneza mabango, logo, na muonekano mzuri wa tovuti mbalimbali ninazotengeneza chuoni na nje ya chuo.
+                </p>
+                <button onclick="somaZaidi('hobby1', this)">Read More</button><br><br>
+                <!-- Kazi ya picha inafunguliwa na JS badala ya kwenda ukurasa mwingine -->
+                <img src="T2.jpg" alt="Image of my hobbies" width="500" onclick="funguaLightbox(this.src)" style="cursor:zoom-in;">
+            </li>
+            <br>
+            <li>
+                <strong>Programming</strong>
+                <p id="hobby2" class="hobby-text">
+                    Kuandika nambari za siri (coding) ni shauku yangu kubwa. Huwa natumia muda mwingi kujifunza algorithms mpya na kutatua changamoto za kimantiki kupitia lugha za programu kama C na JavaScript.
+                </p>
+                <button onclick="somaZaidi('hobby2', this)">Read More</button><br><br>
+                <img src="T3.jpg" alt="Image of my hobbies" width="500" onclick="funguaLightbox(this.src)" style="cursor:zoom-in;">
+            </li>
+            <br>
+            <li>Praise and worship</li>
+        </ul>
+
+        <h3>Favorite Links</h3>
+        <ul>
+            <li><a href="https://m.twitch.tv/">Twitch</a></li>
+            <li>
+                <a href="https://www.youtube.com/">YouTube<br>
+                Click to visit <img src="T4.jpg" width="50"><br></a>
+            </li>
+            <li><a href="https://store.steampowered.com/">Steam</a></li>
+        </ul>
+
+        <h2>Contacts</h2>
+        <p>
+            Email: <a href="mailto:njejetumainiwiliad@gmail.com">njejetumainiwiliad@gmail.com</a><br>
+            Phone: <a href="tel:0740296072">0740296072</a><br>
+            GitHub: <a href="https://github.com">njejetumainiwiliad</a>
+        </p>
+    </section>
+
+    <footer>
+        <p><small>&copy;2026 <br> Tumaini njeje</small></p>
+    </footer>
+
+    <!-- Kipengele cha 5: Kitufe cha Rudi Juu -->
+    <button onclick="rudiJuu()" id="btnScrollTop" title="Go to top">Top</button>
+
+    <!-- ================= JAVASCRIPT SECTION ================= -->
+    <script>
+        // 1. Skills Toggle Function
+        function toggleUjuzi(element) {
+            let details = element.nextElementSibling;
+            if (details.style.display === "block") {
+                details.style.display = "none";
+            } else {
+                details.style.display = "block";
+            }
+        }
+
+        // 2. Education Table Sorting (Ascending/Descending Toggle)
+        let kamaInapanda = true;
+        function pangaJedwali() {
+            let table = document.getElementById("jedwaliElimu");
+            let tbody = table.querySelector("tbody");
+            let rows = Array.from(tbody.rows);
+
+            rows.sort((rowA, rowB) => {
+                let cellA = parseInt(rowA.cells[2].innerText); // Safu ya tatu (index 2) ni mwaka
+                let cellB = parseInt(rowB.cells[2].innerText);
+                return kamaInapanda ? cellA - cellB : cellB - cellA;
+            });
+
+            // Weka upya mistari kwenye jedwali kulingana na mpangilio mpya
+            rows.forEach(row => tbody.appendChild(row));
+            kamaInapanda = !kamaInapanda; // Geuza mtindo kwa mbofyo unaofuata
+        }
+
+        // 3. Hobbies Read More / Read Less Toggle
+        function somaZaidi(id, btn) {
+            let teksti = document.getElementById(id);
+            teksti.classList.toggle("expand");
+            if (teksti.classList.contains("expand")) {
+                btn.innerText = "Read Less";
+            } else {
+                btn.innerText = "Read More";
+            }
+        }
+
+        // 4. Image Lightbox Overlay
+        function funguaLightbox(src) {
+            let overlay = document.createElement("div");
+            overlay.className = "lightbox-overlay";
+            overlay.onclick = function() { overlay.remove(); }; // Funga ukibonyeza popote pembeni
+            
+            overlay.innerHTML = `
+                <div style="position:relative;">
+                    <img src="${src}" style="max-width:90%; max-height:85vh; border:3px solid white;">
