@@ -1,0 +1,6 @@
+Flask
+pypdf
+groq
+markdown2
+gunicorn
+requests
